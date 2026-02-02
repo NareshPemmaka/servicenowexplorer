@@ -1,0 +1,22 @@
+{
+    "name": "x-250585-india-hotel",
+    "version": "1.0.0",
+    "description": "[BUILD AGENT GENERATED]:  A comprehensive hotel booking platform tailored for Indian users, featuring property search and discovery, booking management, payment integration, host management, and support systems with India-specific compliance and localization features.",
+    "license": "UNLICENSED",
+    "scripts": {
+        "build": "now-sdk build",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "dependencies": {
+        "react": "18.2.0",
+        "react-dom": "18.2.0"
+    },
+    "devDependencies": {
+        "@servicenow/sdk": "4.2.0",
+        "@servicenow/glide": "26.0.1",
+        "eslint": "8.50.0",
+        "@servicenow/eslint-plugin-sdk-app-plugin": "4.2.0"
+    }
+}
