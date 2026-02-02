@@ -16,14 +16,21 @@ import './tables/ihb-booking.now'
 import './tables/ihb-payment.now'
 import './tables/ihb-review.now'
 
+// Import script includes
+import './script-includes/india-hotel-utils.now'
+
 // Import business rules
 import './business-rules/booking-validation.now'
 
 // Import ACLs
 import './acls/data-security.now'
 
+// Import Application Menu
+import './application-menu/india-hotel-menu.now'
+
 // Import UI Pages
 import './ui-pages/property-search.now'
+import './ui-pages/india-booking-portal.now'
 
 // Import ATF Tests
 import './atf-tests/property-search-api.now'

@@ -5,13 +5,117 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    '319af33dc33a7e1082ee9a2ed4013153': {
+                        table: 'sys_ui_element'
+                        id: '319af33dc33a7e1082ee9a2ed4013153'
+                    }
+                    '359af33dc33a7e1082ee9a2ed4013150': {
+                        table: 'sys_ui_element'
+                        id: '359af33dc33a7e1082ee9a2ed4013150'
+                    }
+                    '359af33dc33a7e1082ee9a2ed401315b': {
+                        table: 'sys_ui_element'
+                        id: '359af33dc33a7e1082ee9a2ed401315b'
+                    }
+                    '399af33dc33a7e1082ee9a2ed401314d': {
+                        table: 'sys_ui_element'
+                        id: '399af33dc33a7e1082ee9a2ed401314d'
+                    }
+                    '399af33dc33a7e1082ee9a2ed4013158': {
+                        table: 'sys_ui_element'
+                        id: '399af33dc33a7e1082ee9a2ed4013158'
+                    }
+                    '3d9af33dc33a7e1082ee9a2ed401314a': {
+                        table: 'sys_ui_element'
+                        id: '3d9af33dc33a7e1082ee9a2ed401314a'
+                    }
+                    '3d9af33dc33a7e1082ee9a2ed4013155': {
+                        table: 'sys_ui_element'
+                        id: '3d9af33dc33a7e1082ee9a2ed4013155'
+                    }
+                    '719af33dc33a7e1082ee9a2ed401314a': {
+                        table: 'sys_ui_element'
+                        id: '719af33dc33a7e1082ee9a2ed401314a'
+                    }
+                    '719af33dc33a7e1082ee9a2ed4013155': {
+                        table: 'sys_ui_element'
+                        id: '719af33dc33a7e1082ee9a2ed4013155'
+                    }
+                    '759af33dc33a7e1082ee9a2ed4013152': {
+                        table: 'sys_ui_element'
+                        id: '759af33dc33a7e1082ee9a2ed4013152'
+                    }
+                    '799af33dc33a7e1082ee9a2ed401314f': {
+                        table: 'sys_ui_element'
+                        id: '799af33dc33a7e1082ee9a2ed401314f'
+                    }
+                    '799af33dc33a7e1082ee9a2ed401315a': {
+                        table: 'sys_ui_element'
+                        id: '799af33dc33a7e1082ee9a2ed401315a'
+                    }
+                    '7d9af33dc33a7e1082ee9a2ed401314c': {
+                        table: 'sys_ui_element'
+                        id: '7d9af33dc33a7e1082ee9a2ed401314c'
+                    }
+                    '7d9af33dc33a7e1082ee9a2ed4013157': {
+                        table: 'sys_ui_element'
+                        id: '7d9af33dc33a7e1082ee9a2ed4013157'
+                    }
+                    a99ab33dc33a7e1082ee9a2ed40131dd: {
+                        table: 'sys_ui_section'
+                        id: 'a99ab33dc33a7e1082ee9a2ed40131dd'
+                    }
                     admin_override_acl: {
                         table: 'sys_security_acl'
                         id: '28d0e40449c849c1b07a12528eaee9c8'
                     }
+                    all_bookings_module: {
+                        table: 'sys_app_module'
+                        id: 'b63f94e31737418583a00f2400977469'
+                    }
+                    all_properties_module: {
+                        table: 'sys_app_module'
+                        id: '172829f4ba0146f98c3fc723bd47f48a'
+                    }
+                    all_reviews_module: {
+                        table: 'sys_app_module'
+                        id: '0659bd7386b64ae4b6f01cca27201d8b'
+                    }
+                    b19af33dc33a7e1082ee9a2ed4013148: {
+                        table: 'sys_ui_element'
+                        id: 'b19af33dc33a7e1082ee9a2ed4013148'
+                    }
+                    b19af33dc33a7e1082ee9a2ed401314c: {
+                        table: 'sys_ui_element'
+                        id: 'b19af33dc33a7e1082ee9a2ed401314c'
+                    }
+                    b19af33dc33a7e1082ee9a2ed4013157: {
+                        table: 'sys_ui_element'
+                        id: 'b19af33dc33a7e1082ee9a2ed4013157'
+                    }
+                    b59af33dc33a7e1082ee9a2ed4013154: {
+                        table: 'sys_ui_element'
+                        id: 'b59af33dc33a7e1082ee9a2ed4013154'
+                    }
+                    b99af33dc33a7e1082ee9a2ed4013151: {
+                        table: 'sys_ui_element'
+                        id: 'b99af33dc33a7e1082ee9a2ed4013151'
+                    }
+                    bd9af33dc33a7e1082ee9a2ed401314e: {
+                        table: 'sys_ui_element'
+                        id: 'bd9af33dc33a7e1082ee9a2ed401314e'
+                    }
+                    bd9af33dc33a7e1082ee9a2ed4013159: {
+                        table: 'sys_ui_element'
+                        id: 'bd9af33dc33a7e1082ee9a2ed4013159'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '606170a281dc40b7a0053732cc8b082e'
+                    }
+                    booking_portal_module: {
+                        table: 'sys_app_module'
+                        id: '7ca8d3093d9e4c53b8f00958a2d6ac78'
                     }
                     booking_validation_rule: {
                         table: 'sys_script'
@@ -20,6 +124,10 @@ declare global {
                     cleanup_test_property: {
                         table: 'sys_atf_step'
                         id: 'e12ae054c36548928a3a02361760f3e9'
+                    }
+                    configuration_separator: {
+                        table: 'sys_app_module'
+                        id: '7ed0d932aecd4a099eeffac9c8e95b15'
                     }
                     convenience_fee: {
                         table: 'sys_properties'
@@ -36,6 +144,30 @@ declare global {
                     draft_booking_expiry: {
                         table: 'sys_properties'
                         id: '20f0ea173c2c4597916214ae7e886d31'
+                    }
+                    f19af33dc33a7e1082ee9a2ed401314e: {
+                        table: 'sys_ui_element'
+                        id: 'f19af33dc33a7e1082ee9a2ed401314e'
+                    }
+                    f19af33dc33a7e1082ee9a2ed4013159: {
+                        table: 'sys_ui_element'
+                        id: 'f19af33dc33a7e1082ee9a2ed4013159'
+                    }
+                    f59af33dc33a7e1082ee9a2ed401314b: {
+                        table: 'sys_ui_element'
+                        id: 'f59af33dc33a7e1082ee9a2ed401314b'
+                    }
+                    f59af33dc33a7e1082ee9a2ed4013156: {
+                        table: 'sys_ui_element'
+                        id: 'f59af33dc33a7e1082ee9a2ed4013156'
+                    }
+                    f99af33dc33a7e1082ee9a2ed4013153: {
+                        table: 'sys_ui_element'
+                        id: 'f99af33dc33a7e1082ee9a2ed4013153'
+                    }
+                    fd9af33dc33a7e1082ee9a2ed4013150: {
+                        table: 'sys_ui_element'
+                        id: 'fd9af33dc33a7e1082ee9a2ed4013150'
                     }
                     flexible_cancel_policy: {
                         table: 'x_250585_india_hot_policy'
@@ -57,9 +189,37 @@ declare global {
                         table: 'sys_security_acl'
                         id: '2ff708fabb5f49d8a8dd4345e62a6d01'
                     }
+                    guest_services_separator: {
+                        table: 'sys_app_module'
+                        id: 'a201ae1c3d5a4a27b9a45d2e6d57a6a4'
+                    }
                     host_booking_read_acl: {
                         table: 'sys_security_acl'
                         id: '61eb515737be42c9a245a13ea2ee9ce6'
+                    }
+                    host_bookings_module: {
+                        table: 'sys_app_module'
+                        id: 'd4d79bf04ae9454187b6baf371c79c7c'
+                    }
+                    host_management_separator: {
+                        table: 'sys_app_module'
+                        id: 'fcac9eb288e14ad6b0120a5506f633be'
+                    }
+                    india_booking_portal: {
+                        table: 'sys_ui_page'
+                        id: 'fb34538d3f164087bea9f16fc9d95852'
+                    }
+                    india_hotel_booking_menu: {
+                        table: 'sys_app_application'
+                        id: 'c1fa9330e9b149c7bf20336943d16a36'
+                    }
+                    india_hotel_category: {
+                        table: 'sys_app_category'
+                        id: '4b0c291bedc64bd7a6b10b8373e70775'
+                    }
+                    IndiaHotelUtils: {
+                        table: 'sys_script_include'
+                        id: 'f5dc81a9ef6a46f3b138750136ab790d'
                     }
                     log_property_created: {
                         table: 'sys_atf_step'
@@ -72,6 +232,18 @@ declare global {
                     log_test_start: {
                         table: 'sys_atf_step'
                         id: 'e8a1eca61ed74c99a69fdff13df38903'
+                    }
+                    my_bookings_module: {
+                        table: 'sys_app_module'
+                        id: '43962eabb49d4e4ab6b904d99496a0a9'
+                    }
+                    my_properties_module: {
+                        table: 'sys_app_module'
+                        id: '428b00795c6f46348f873ccbaba0d7c5'
+                    }
+                    my_reviews_module: {
+                        table: 'sys_app_module'
+                        id: 'baebdfb753fa4627af0340cd3adab4ec'
                     }
                     package_json: {
                         table: 'sys_module'
@@ -97,6 +269,14 @@ declare global {
                         table: 'sys_properties'
                         id: '41d681230ada4a7180da7f9acd6ed4b9'
                     }
+                    payments_module: {
+                        table: 'sys_app_module'
+                        id: 'b8033a182f6046819408b4d80e6ee69a'
+                    }
+                    policies_module: {
+                        table: 'sys_app_module'
+                        id: 'bb902e6b09e0464aa60faaef63c5d1a4'
+                    }
                     price_alert_enabled: {
                         table: 'sys_properties'
                         id: 'e3d39d93a58c40fe9c6dce05696475bc'
@@ -109,13 +289,29 @@ declare global {
                         table: 'sys_atf_test'
                         id: '5f7cfb4aaedb4b0b9b9201cb47394f67'
                     }
+                    property_search_module: {
+                        table: 'sys_app_module'
+                        id: '18b9504cf2f141a180f2c0e5ccae7d8f'
+                    }
                     property_search_page: {
                         table: 'sys_ui_page'
                         id: '6d99818388fa4ad389f71b6c3dc67bec'
                     }
+                    rate_plans_module: {
+                        table: 'sys_app_module'
+                        id: '082d879e93684cc08e6d3b9e10a44c00'
+                    }
                     review_create_acl: {
                         table: 'sys_security_acl'
                         id: 'de7937a616f644a08c73559b55572429'
+                    }
+                    room_types_module: {
+                        table: 'sys_app_module'
+                        id: '7ad0542d5571450e8d8adaf015aa7e6c'
+                    }
+                    saved_properties_module: {
+                        table: 'sys_app_module'
+                        id: '693cdfbfa82748e2956147515fbfba97'
                     }
                     search_properties_request: {
                         table: 'sys_atf_step'
@@ -124,6 +320,10 @@ declare global {
                     search_results_limit: {
                         table: 'sys_properties'
                         id: '8bad47ab5221428eb391677989c87556'
+                    }
+                    service_portal_separator: {
+                        table: 'sys_app_module'
+                        id: '79444eb27ffc4c27951bd8b583efde24'
                     }
                     sms_api_key: {
                         table: 'sys_properties'
@@ -137,13 +337,25 @@ declare global {
                         table: 'sys_module'
                         id: 'edc76054fba041e4889d88090af4051a'
                     }
+                    'src_server_script-includes_india-hotel-utils_js': {
+                        table: 'sys_module'
+                        id: '597f3b93d1d94afcae22b7ab9f60672c'
+                    }
                     strict_cancel_policy: {
                         table: 'x_250585_india_hot_policy'
                         id: '5811da79259041dd945670f8b415a1b4'
                     }
+                    support_admin_separator: {
+                        table: 'sys_app_module'
+                        id: '496b197fc7e24fe08aca47e140c8224b'
+                    }
                     user_profile_read_acl: {
                         table: 'sys_security_acl'
                         id: '597f20ebb26a4639942aaa839fa4db69'
+                    }
+                    user_profiles_module: {
+                        table: 'sys_app_module'
+                        id: 'b77f1792493b4bed946756e8718844f5'
                     }
                     verify_json_valid: {
                         table: 'sys_atf_step'
@@ -164,6 +376,22 @@ declare global {
                     whatsapp_access_token: {
                         table: 'sys_properties'
                         id: '7cea9075bd524fe8bbc918000355bd5c'
+                    }
+                    'x_250585_india_hot/client': {
+                        table: 'sys_ux_lib_asset'
+                        id: '25c4b2c52b2c4f62be33ba6886c95e4b'
+                    }
+                    'x_250585_india_hot/client.js.map': {
+                        table: 'sys_ux_lib_asset'
+                        id: '44f820c5166546a2bcba6e1c0f433d3c'
+                    }
+                    'x_250585_india_hot/portal-booking': {
+                        table: 'sys_ux_lib_asset'
+                        id: '5a0d2f1e0ebf4b04867364700a959440'
+                    }
+                    'x_250585_india_hot/portal-booking.js.map': {
+                        table: 'sys_ux_lib_asset'
+                        id: '800d6bd2e75c4cd68bc08ee89b3b280b'
                     }
                     'x_250585_india_hot/search': {
                         table: 'sys_ux_lib_asset'
